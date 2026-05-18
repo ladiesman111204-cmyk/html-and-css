@@ -1,0 +1,20 @@
+p {
+color:blue;
+}
+button {
+    background:gray; 
+    color: white;
+    border: none;
+    border-radius: 10%
+}
+
+img{
+    border-radius: 50%;
+}
+
+.button {
+    background:green; 
+    color: white;
+    border: none;
+    border-radius: 10%
+}
